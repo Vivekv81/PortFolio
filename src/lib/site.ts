@@ -9,9 +9,9 @@ export const site = {
   headline: "Building intelligent systems that turn complex problems into useful products.",
   supporting:
     "I'm an AI Engineer focused on building practical AI/ML applications, intelligent systems and software products. I enjoy working across machine learning, natural language processing and emerging generative AI technologies to transform ideas into working solutions.",
-  availability: "Open to AI / ML engineering roles",
   resume:
     "https://drive.google.com/file/d/1DR600XXLvaD_ExeHKANZjsOfN1hpl-Ft/view?usp=drivesdk",
+  coffee: "https://buymeacoffee.com/vivekv3",
   // Drop in a hosted image URL (or a file in /public) to replace the placeholder.
   photo: "",
   socials: {

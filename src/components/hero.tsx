@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowDownRight, ArrowRight, Download, MapPin, Sparkles } from "lucide-react";
+import { ArrowDownRight, ArrowRight, Download, Sparkles } from "lucide-react";
 import { NeuralCanvas } from "@/components/neural-canvas";
 import { Portrait } from "@/components/portrait";
 import { GithubIcon, LinkedinIcon } from "@/components/brand-icons";
@@ -31,24 +31,8 @@ export function Hero() {
       <div className="container-page relative">
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-7">
-            <div
-              className="animate-in-up flex flex-wrap items-center gap-3"
-              style={{ animationDelay: "0.02s" }}
-            >
-              <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/70 px-3 py-1.5 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-ink-soft shadow-soft">
-                <span className="relative flex size-1.5">
-                  <span className="absolute inline-flex size-full animate-ping rounded-full bg-accent opacity-60" />
-                  <span className="relative inline-flex size-1.5 rounded-full bg-accent" />
-                </span>
-                {site.availability}
-              </span>
-              <span className="inline-flex items-center gap-1.5 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-muted-foreground">
-                <MapPin className="size-3" /> {site.location}
-              </span>
-            </div>
-
             <p
-              className="animate-in-up mt-8 font-mono text-[0.68rem] uppercase tracking-[0.28em] text-accent delay-1"
+              className="animate-in-up font-mono text-[0.68rem] uppercase tracking-[0.28em] text-accent"
               style={{ animationDelay: "0.08s" }}
             >
               AI Engineer
@@ -56,7 +40,7 @@ export function Hero() {
 
             <h1
               id="hero-title"
-              className="animate-in-up mt-3 font-serif text-[clamp(3.4rem,9vw,6.4rem)] leading-[0.92] tracking-[-0.025em] delay-1"
+              className="animate-in-up mt-4 font-serif text-[clamp(3.4rem,9vw,6.4rem)] leading-[0.92] tracking-[-0.025em] delay-1"
               style={{ animationDelay: "0.12s" }}
             >
               Vivek Visave<span className="text-accent">.</span>

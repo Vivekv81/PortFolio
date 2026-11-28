@@ -42,11 +42,6 @@ export function Portrait({ className }: { className?: string }) {
               Portrait reserved
             </span>
           </div>
-
-          <div className="absolute inset-x-4 bottom-5 flex items-center gap-2 font-mono text-[0.55rem] uppercase tracking-[0.18em] text-muted-foreground/80">
-            <span className="size-1.5 rounded-full bg-accent animate-pulse-soft" />
-            <span>{site.location}</span>
-          </div>
         </div>
       )}
       <div className="pointer-events-none absolute inset-0 rounded-[1.4rem] ring-1 ring-inset ring-foreground/5" />
